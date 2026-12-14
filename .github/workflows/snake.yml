@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Profile Visuals
 
 on:
   schedule:
@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate github-snake.svg & github-snake-dark.svg
+      - name: Generate Contribution Snake (Light & Dark)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -27,6 +27,17 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate 3D Contribution Graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect 3D SVGs into dist
+        run: |
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/
+          cp profile-3d-contrib/profile-night-view.svg dist/
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

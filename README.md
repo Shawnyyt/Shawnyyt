@@ -1,6 +1,6 @@
 <!-- Animated Gradient Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Hi%2C%20I%27m%20Howard&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=UESTC%20%C2%B7%20AI%20Agent%20%26%20Full-Stack%20Builder&descAlignY=62&descSize=18&animation=twinkling" alt="Howard Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Howard%20(Shawnyyt)&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=UESTC%20CS%20%7C%20AI%20Agent%20%2B%20Full-Stack%20Builder&descAlignY=62&descSize=18&animation=twinkling" alt="Howard Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Effect -->
@@ -28,15 +28,14 @@
 
 ```yaml
 name: Howard (@Shawnyyt)
-education: University of Electronic Science and Technology of China (UESTC)
-major: Computer Science and Technology
-interests:
-  - AI Agents & Multi-Agent Orchestration (GUI Agent, Text2SQL, Spring AI)
-  - LLM Training, Alignment & ML Systems (PyTorch, RLHF, CS336)
-  - Full-Stack & Distributed Systems (Spring Cloud Alibaba, React 19, RPC)
-current_builds:
-  - "🌟 Luma: Microservices + Spring AI Multi-Agent content community"
-  - "⏸️ WaitBreak: macOS menu bar companion for AI coding agents"
+school: UESTC (Computer Science & Technology)
+focus:
+  - AI Agents & Multi-Agent Systems (GUI Agent, Text2SQL, Spring AI)
+  - LLM Training, RLHF & ML Systems (PyTorch, CS336)
+  - Full-Stack & Distributed Systems (Spring Cloud Alibaba, React 19)
+building:
+  - "Luma: Microservices + Spring AI Multi-Agent community"
+  - "WaitBreak: macOS menu bar companion for AI coding agents"
 ```
 
 ---
@@ -89,11 +88,7 @@ current_builds:
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,rust,ts,c,pytorch,spring,react,vite,docker,linux,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,rust,ts,c,pytorch,spring,react,vite,docker,linux,git&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python,java,rust,ts,c,pytorch,spring,react,vite,docker,linux,git&theme=dark" alt="Tech Stack" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=python,java,rust,ts,c,pytorch,spring,react,vite,docker,linux,git&theme=dark" alt="Tech Stack" />
 </p>
 
 <p align="center">
@@ -129,7 +124,11 @@ current_builds:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shawnyyt&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=06B6D4&point=A855F7&area=true&area_color=312E81&hide_border=true" alt="Activity Graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shawnyyt/Shawnyyt/output/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shawnyyt/Shawnyyt/output/profile-night-view.svg" />
+    <img src="https://raw.githubusercontent.com/Shawnyyt/Shawnyyt/output/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+  </picture>
 </p>
 
 <!-- Animated Gradient Wave Footer -->
